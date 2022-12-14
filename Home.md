@@ -1,5 +1,4 @@
 Welcome to the KBox wiki!
 
-# KBOX
+#Electronics
 
-Knowledge box
